@@ -1,0 +1,108 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Pessoal - José Rodrigues Poças Neto</title>
+    <!-- Link para o arquivo CSS externo -->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- Menu de Navegação por Âncoras -->
+    <header>
+        <div class="header-container">
+        <!-- Minha foto -->
+        <div class="perfil">
+            <img src="projeto_tecnologica\AtividadePratica\img\Foto José.jpg" alt="Foto de José" class="foto-header">
+            <span>Seu Nome</span>
+        </div>
+        <nav>
+            <a href="#sobre">Sobre Mim</a>
+            <a href="#formacao">Formação</a>
+            <a href="#portfolio">Portfólio</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- Seção 1: Sobre Mim -->
+    <section id="sobre">
+        <h1>Sobre Mim</h1>
+        <p>Sou estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> em Paranaguá, PR.</p>
+        <p>Sou formado em Administração de empresas e trabalho há mais de 10 anos na área, porém sempre fui fanático por técnicologia e resolvi virar a mesa e tentar entrar nesse mercado tão competitivo.</p>
+        <h3>Hobbies</h3>
+        <ul>
+            <li>Jogos (video-game,xadrez)</li>
+            <li>Leitura, Filmes e Séries</li>
+            <li>Pescarias em geral</li>
+        </ul>
+    </section>
+
+    <!-- Seção 2: Formação -->
+    <section id="formacao" class="alt-bg">
+        <div class="container">
+            <h1>Formação Educacional</h1>
+            <p><strong>Superior de Tecnologia em ADS (em andamento)</strong></p>
+            <p>Instituição: Uninter | Conclusão prevista: 2028</p>
+            <p><strong>Superior Bacharel em Administração (concluído)</strong></p>
+            <p>Instituição: Uninorte | Conclusão: 2013</p>
+            <p><strong>Técnico em Segurança do Trabalho (concluído)</strong></p>
+            <p>Instituição: Colégio Leão XIII | Conclusão: 2017</p>
+            <p><strong>Idiomas:</strong> Inglês Avançado</p>
+        </div>
+    </section>
+
+    <!-- Seção 3: Portfólio -->
+    <section id="portfolio">
+        <h1>Meus Trabalhos</h1>
+        <p>Abaixo estão alguns links para repositórios no meu GitHub:</p>
+        <ul>
+            <!-- Projetos fictícios apenas para preencher essa seção, ainda sou muito iniciante e não possuo nenhum portifólio-->
+            <li><a href="#">Projeto: Sistema de pagamento online</a></li>
+            <li><a href="#">Projeto: Modelagem SQL</a></li>
+            <li><a href="#">Projeto: Protocolo Cybersegurança contra Hacks</a></li>
+        </ul>
+    </section>
+
+   <!-- Seção 4: Contato -->
+<section id="contato" class="alt-bg">
+    <div class="container">
+        <h1>Entre em Contato</h1>
+        
+        <!-- Links Diretos (WhatsApp e E-mail) -->
+        <div class="contatos-diretos">
+            <a href="https://wa.me/5541999999999" target="_blank" class="btn-whats">
+                WhatsApp: (41) 99999-9999
+            </a><br>
+            <a href="mailto:pocasneto@gmail.com" class="btn-email">
+                E-mail: pocasneto@gmail.com
+            </a>
+            
+        </div>
+        <!-- Formulário de Contato -->
+        <p>Ou, se preferir, envie uma mensagem pelo formulário:</p>
+
+        <form id="formContato">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Digite seu nome completo">
+            
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" placeholder="email@exemplo.com">
+            
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" rows="4" placeholder="Escreva sua mensagem aqui"></textarea>
+            
+            <button type="submit">Enviar Formulário</button>
+        </form>
+        <div id="feedback" style="display:none; margin-top:15px; color: #2563eb; font-weight: bold;"></div>
+    </div>
+    </section>
+
+    <footer>
+        <p><strong>Desenvolvido</strong> por José Rodrigues Poças Neto Estudante de ADS pela Uninter</p>
+                <img src="projeto_tecnologica\AtividadePratica\img\Logo-uninter.png" alt="Logo Uninter" class="logo-uninter">
+    </footer>
+
+    <!-- Link para o arquivo JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>

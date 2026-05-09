@@ -1,0 +1,42 @@
+/* Estilização dos contatos diretos */
+body{
+    background-color: rgba(255, 255, 255, 0.671);
+    font-family: Arial, sans-serif;
+   }
+
+.contatos-diretos {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.contatos-diretos a {
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+    transition: transform 0.2s, background 0.3s;
+    display: inline-block;
+}
+
+.btn-whats {
+    background-color: #25d366; /* Verde pois o zap é verde */
+}
+
+.btn-email {
+    background-color: #5a5454; /* Chamar a atenção para o e-mail */
+}
+
+.contatos-diretos a:hover {
+    transform: scale(1.05);
+    filter: brightness(90%);
+}
+
+/* Ajuste para dispositivos móveis */
+@media (max-width: 600px) {
+    .contatos-diretos {
+        flex-direction: column;
+    }
+}
